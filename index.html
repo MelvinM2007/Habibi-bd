@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday! 🎬</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <header class="hero">
+        <div class="hero-content">
+            <span class="badge"><i class="fas fa-film"></i> A SPECIAL ORIGINAL PRODUCTION</span>
+            <h1>THE STORY OF US</h1>
+            <p class="tagline">The most beautiful story ever told, starring the most amazing person.</p>
+            <div class="hero-buttons">
+                <button class="btn btn-play" onclick="scrollToMemories()"><i class="fas fa-play"></i> Read Memories</button>
+            </div>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <section class="movie-section">
+            <h2 class="section-title">Trending Chapters</h2>
+            <div class="movie-grid">
+                
+                <div class="movie-card" onclick="openModal('modal1')">
+                    <div class="card-fallback-mesh red-mesh">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <div class="card-info">
+                        <h3>Chapter 1: The Beginning</h3>
+                        <p><span class="match">100% Match</span> Season 1</p>
+                    </div>
+                </div>
+
+                <div class="movie-card" onclick="openModal('modal2')">
+                    <div class="card-fallback-mesh gold-mesh">
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <div class="card-info">
+                        <h3>Chapter 2: Favorite Moments</h3>
+                        <p><span class="match">99.9% Match</span> Season 2</p>
+                    </div>
+                </div>
+
+                <div class="movie-card" onclick="openModal('modal3')">
+                    <div class="card-fallback-mesh blue-mesh">
+                        <i class="fas fa-laugh-beam"></i>
+                    </div>
+                    <div class="card-info">
+                        <h3>Chapter 3: Inside Jokes</h3>
+                        <p><span class="match">100% Match</span> Limited Series</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <div id="modal1" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" onclick="closeModal('modal1')">&times;</span>
+            <h2>How It All Started 🍿</h2>
+            <p>Write your beautiful message here about your first impressions or how you two met. Keep it heartfelt and unique to your journey together.</p>
+        </div>
+    </div>
+
+    <div id="modal2" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" onclick="closeModal('modal2')">&times;</span>
+            <h2>My Favorite Memories With You 🌌</h2>
+            <p>Type out some specific dates, trips, or quiet moments that meant the world to you here.</p>
+        </div>
+    </div>
+
+    <div id="modal3" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" onclick="closeModal('modal3')">&times;</span>
+            <h2>The Blooper Reel 😂</h2>
+            <p>List your funniest memories, inside jokes, and silly things that always make both of you smile.</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

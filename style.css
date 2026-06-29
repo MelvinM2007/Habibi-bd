@@ -1,0 +1,198 @@
+:root {
+    --primary-color: #e50914; /* Netflix Red */
+    --bg-color: #0b0b0b;
+    --text-color: #ffffff;
+    --card-bg: #141414;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    overflow-x: hidden;
+}
+
+/* Cinematic Mesh Gradient instead of image */
+.hero {
+    height: 75vh;
+    background: linear-gradient(135deg, #1f0305 0%, #0b0b0b 60%), 
+                radial-gradient(circle at top right, #4a0e17, transparent);
+    display: flex;
+    align-items: center;
+    padding: 0 6%;
+    border-bottom: 3px solid #1a1a1a;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.badge {
+    background: rgba(229, 9, 20, 0.15);
+    color: var(--primary-color);
+    border: 1px solid rgba(229, 9, 20, 0.4);
+    padding: 6px 12px;
+    font-size: 0.75rem;
+    font-weight: bold;
+    border-radius: 4px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.hero-content h1 {
+    font-size: 4rem;
+    margin: 20px 0 10px 0;
+    font-weight: 900;
+    letter-spacing: -1px;
+    background: linear-gradient(to right, #fff, #888);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.tagline {
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+    color: #aaaaaa;
+}
+
+.btn-play {
+    background-color: var(--text-color);
+    color: black;
+    padding: 14px 32px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    transition: transform 0.2s, background 0.2s;
+}
+
+.btn-play:hover {
+    background-color: #e6e6e6;
+    transform: scale(1.05);
+}
+
+/* Gallery Styling */
+.main-content {
+    padding: 60px 6% 80px 6%;
+}
+
+.section-title {
+    font-size: 1.6rem;
+    margin-bottom: 25px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+.movie-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 25px;
+}
+
+.movie-card {
+    background-color: var(--card-bg);
+    border-radius: 8px;
+    overflow: hidden;
+    cursor: pointer;
+    border: 1px solid #222;
+    transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Card Visual Artworks using pure CSS gradients */
+.card-fallback-mesh {
+    height: 180px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2.5rem;
+}
+
+.red-mesh { background: linear-gradient(45deg, #400709, #141414); color: #ff4d5a; }
+.gold-mesh { background: linear-gradient(45deg, #3a2a07, #141414); color: #ffcd38; }
+.blue-mesh { background: linear-gradient(45deg, #092540, #141414); color: #38b6ff; }
+
+.card-info {
+    padding: 20px;
+}
+
+.card-info h3 {
+    font-size: 1.1rem;
+    margin-bottom: 5px;
+}
+
+.match {
+    color: #46d369;
+    font-weight: bold;
+    font-size: 0.9rem;
+}
+
+.movie-card:hover {
+    transform: translateY(-5px);
+    border-color: #444;
+    box-shadow: 0 12px 20px rgba(0,0,0,0.7);
+}
+
+/* Modals */
+.modal {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.9);
+    z-index: 100;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.modal-content {
+    background: linear-gradient(180deg, #1f1f1f, #141414);
+    padding: 40px;
+    border-radius: 12px;
+    max-width: 550px;
+    width: 100%;
+    position: relative;
+    border: 1px solid #333;
+    animation: scaleUp 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.modal-content h2 {
+    margin-bottom: 15px;
+    font-size: 1.8rem;
+}
+
+.modal-content p {
+    line-height: 1.7;
+    color: #cccccc;
+    font-size: 1.05rem;
+}
+
+.close-btn {
+    position: absolute;
+    top: 20px;
+    right: 25px;
+    font-size: 2rem;
+    cursor: pointer;
+    color: #888;
+}
+
+.close-btn:hover {
+    color: white;
+}
+
+@keyframes scaleUp {
+    from { opacity: 0; transform: scale(0.95); }
+    to { opacity: 1; transform: scale(1); }
+}
